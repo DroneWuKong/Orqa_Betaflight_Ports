@@ -3,8 +3,8 @@
   "series": "2026.6",
   "artifact_prefix": "",
   "repository": "betaflight/betaflight",
-  "tag": "2026.6.2",
-  "revision": "e0b7bb01b17b21351057e9ead2d1ab39dd44fa16",
+  "tag": "2026.12.1",
+  "revision": "f788303e009a5d3b5f151345db622bd756b0b7e0",
   "toolchain": {
     "version": "13.3.1",
     "url": "https://developer.arm.com/-/media/Files/downloads/gnu/13.3.rel1/binrel/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi.tar.xz",
